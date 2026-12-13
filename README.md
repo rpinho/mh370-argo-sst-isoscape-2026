@@ -3,6 +3,7 @@
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**
 > Do NOT post anything to X, Instagram, TikTok, or any other social media, and do NOT contact any search operator, government agency, or family member.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166560.svg)](https://doi.org/10.5281/zenodo.25166560)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 > **AI-Assistance & Peer-Review Disclosure:** Directed by Ricardo Pinho (`ORCID: 0009-0006-2744-2599`); analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1 `VERDICT: ACCEPT`) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`9/9` pytest passing; `0` diffs across `1,363` unblinded fields and `106` null-swarm fields). **Not externally peer-reviewed.**
@@ -68,7 +69,7 @@ Raw oceanographic archives (including the `17 MB` `oisst_sio_20140308_20150729.n
 
 See `CITATION.cff` or cite as:
 
-> Pinho, R. (2026). *Pre-Registered Validation of NOAA OISST v2.1 and Seawater $\delta^{18}\text{O}_{sw}$ Isoscapes Against 2014–2015 Southern Indian Ocean Argo and MEOP Seal Profiles for MH370 Barnacle Paleothermometry* (Version 1.0.0). Zenodo. (DOI pending archival minting)
+> Pinho, R. (2026). *Pre-Registered Validation of NOAA OISST v2.1 and Seawater $\delta^{18}\text{O}_{sw}$ Isoscapes Against 2014–2015 Southern Indian Ocean Argo and MEOP Seal Profiles for MH370 Barnacle Paleothermometry* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25166560 (Concept DOI: `10.5281/zenodo.25166559`)
 
 ## License
 

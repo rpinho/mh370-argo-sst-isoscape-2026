@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-argo-sst-isoscape-2026
-- **Zenodo DOI:** Pending archival minting
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25166560 (Concept DOI: `10.5281/zenodo.25166559`; Record: https://zenodo.org/records/25166560)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis, code, and independent blind `CLEAN_ROOM` refereeing (R1) were performed by AI agents; all headline numbers were reproduced bit-for-bit from an isolated fresh clone (`9/9` pytest passed; `0` diffs across `1,363` unblinded fields and `106` null-swarm fields). Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 **`VERDICT: ACCEPT`** (`9/9` pytest passed; fresh-clone bit-for-bit reproducibility verified for `pre_unblinding_null_swarm.json` and `unblinded_results.json` — see `REFEREE_R1.md`).
